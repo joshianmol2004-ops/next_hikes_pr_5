@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:21:31.035974",
+  "generated_at": "2026-11-30T17:30:16.745287",
   "repository_url": "https://github.com/joshianmol2004-ops/next_hikes_pr_5.git",
   "max_slides_allowed": 20,
   "planned_slide_count": 16,
@@ -13,16 +13,16 @@
     "unit_tests": false,
     "package_config": false,
     "dockerfile": false,
-    "ci_workflow": false,
+    "ci_workflow": true,
     "satisfaction_csv_root": true,
     "satisfaction_csv_outputs": true,
     "tracking_report_json": true,
     "ridge_model_pkl": true
   },
   "tracking_summary": {
-    "r2": 0.7244560871947396,
-    "rmse": 0.1866514902687554,
-    "mae": 0.13599823423574015
+    "r2": 0.818303116615123,
+    "rmse": 0.23183124512827066,
+    "mae": 0.1600419555034354
   },
   "manual_items_to_attach": [
     "Screenshot of running dashboard in browser",

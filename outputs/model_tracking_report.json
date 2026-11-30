@@ -1,8 +1,8 @@
 {
   "code_version": "v1.0.0-tellco",
-  "start_time": "2026-11-30 15:04:17",
-  "end_time": "2026-11-30 15:04:26",
-  "duration_seconds": 8.294,
+  "start_time": "2026-11-30 17:37:59",
+  "end_time": "2026-11-30 17:38:33",
+  "duration_seconds": 34.22,
   "source": "/content/telcom_data (2).csv",
   "parameters": {
     "k_engagement": 3,
@@ -13,9 +13,9 @@
     "random_state": 42
   },
   "metrics": {
-    "r2": 0.7244560871947396,
-    "rmse": 0.1866514902687554,
-    "mae": 0.13599823423574015
+    "r2": 0.818303116615123,
+    "rmse": 0.23183124512827066,
+    "mae": 0.1600419555034354
   },
   "artifacts": [
     "outputs/user_satisfaction_scores.csv",
