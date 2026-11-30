@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-11-30T15:21:31.035974",
+  "repository_url": "https://github.com/joshianmol2004-ops/next_hikes_pr_5.git",
+  "max_slides_allowed": 20,
+  "planned_slide_count": 16,
+  "growth_recommendation": "Positive",
+  "purchase_recommendation": "Conditional Buy",
+  "artifacts_present": {
+    "pipeline_script": false,
+    "data_prep_module": false,
+    "feature_store_module": false,
+    "dashboard_app": false,
+    "unit_tests": false,
+    "package_config": false,
+    "dockerfile": false,
+    "ci_workflow": false,
+    "satisfaction_csv_root": true,
+    "satisfaction_csv_outputs": true,
+    "tracking_report_json": true,
+    "ridge_model_pkl": true
+  },
+  "tracking_summary": {
+    "r2": 0.7244560871947396,
+    "rmse": 0.1866514902687554,
+    "mae": 0.13599823423574015
+  },
+  "manual_items_to_attach": [
+    "Screenshot of running dashboard in browser",
+    "Final presentation deck (<= 20 slides, including title slide and references)",
+    "Verified GitHub links for analysis code and dashboard code"
+  ],
+  "slides": [
+    {
+      "slide": 1,
+      "title": "Title Page",
+      "focus": "TellCo Telecommunications Due Diligence \u2014 Republic of Pefkakia (User Analytics & Investment Brief)"
+    },
+    {
+      "slide": 2,
+      "title": "Executive Summary & Verdict",
+      "focus": "Positive growth outlook in mobile data/streaming/gaming; Conditional Buy pending ARPU, margin & network capex diligence"
+    },
+    {
+      "slide": 3,
+      "title": "Business Context & Data Prep",
+      "focus": "1-month xDR dataset, mean/mode missing & IQR outlier treatment, reusable data prep & feature store modules"
+    },
+    {
+      "slide": 4,
+      "title": "Task 1: Handsets & Manufacturers",
+      "focus": "Top 10 handsets, top 3 manufacturers, top 5 handsets per top 3 manufacturer & marketing recommendations"
+    },
+    {
+      "slide": 5,
+      "title": "Task 1: Univariate & Bivariate EDA",
+      "focus": "Dispersion metrics (mean, median, std, IQR, skew), distributions & app DL+UL vs total traffic relationships"
+    },
+    {
+      "slide": 6,
+      "title": "Task 1: Deciles, Correlation & PCA",
+      "focus": "Top 5 duration deciles total DL+UL traffic, app correlation matrix & PCA (4 bullet points max)"
+    },
+    {
+      "slide": 7,
+      "title": "Task 2: User Engagement Metrics",
+      "focus": "Per-MSISDN sessions, duration & total DL+UL traffic; top 10 users per metric and per application"
+    },
+    {
+      "slide": 8,
+      "title": "Task 2: Top Apps, Elbow & k=3 Clusters",
+      "focus": "Top 3 apps chart, elbow inertia curve & non-normalized min/max/mean/total stats per engagement cluster"
+    },
+    {
+      "slide": 9,
+      "title": "Task 3: Network Experience Extremes",
+      "focus": "Top 10, bottom 10 & top 10 most frequent values for TCP retransmission, RTT & throughput"
+    },
+    {
+      "slide": 10,
+      "title": "Task 3: Handsets & k=3 Experience Clusters",
+      "focus": "Throughput & TCP retransmission per handset type + behavioral descriptions of 3 experience clusters"
+    },
+    {
+      "slide": 11,
+      "title": "Task 4: Engagement, Experience & Satisfaction",
+      "focus": "Euclidean distances to least-engaged & worst-experience clusters, satisfaction score & top 10 satisfied users"
+    },
+    {
+      "slide": 12,
+      "title": "Task 4: Regression & k=2 Clusters",
+      "focus": "Satisfaction prediction regression metrics, k=2 cluster averages & exported user satisfaction table"
+    },
+    {
+      "slide": 13,
+      "title": "Task 4.7: Model Deployment & Tracking",
+      "focus": "Code version, start/end time, source, parameters, convergence/error metrics & output artifacts"
+    },
+    {
+      "slide": 14,
+      "title": "Growth Potential & Opportunities",
+      "focus": "Positive demand momentum across streaming/gaming and high-value segments; targeted network & bundle focus"
+    },
+    {
+      "slide": 15,
+      "title": "Limitations & Risks",
+      "focus": "Single-month xDR window, no ARPU/churn/cost ledger, mean/mode imputation effects & 'undefined' handsets"
+    },
+    {
+      "slide": 16,
+      "title": "Final Recommendation & References",
+      "focus": "Conditional Buy decision criteria, GitHub & dashboard links, dashboard screenshot reference & slide cap (<= 20 slides)"
+    }
+  ]
+}
